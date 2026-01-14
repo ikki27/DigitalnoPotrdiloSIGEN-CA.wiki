@@ -63,11 +63,6 @@ Trenutno implementirano (v1.0)
 *  API za tretje osebe - Integracija z eUprava sistemi
 
 
-## GDPR & Varnost
-Projekt je v fazi GDPR nadgradnje z namenom doseči 100% skladnost z EU uredbo:
-![gdpr](https://github.com/user-attachments/assets/f96cec56-e45a-47a9-abf2-1220953bd657)
-
-
  ## Milestones & Timeline
 M1: GDPR Legal Foundation
 Rok: 20. januar 2026
