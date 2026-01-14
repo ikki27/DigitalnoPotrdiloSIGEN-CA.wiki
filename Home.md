@@ -3,6 +3,21 @@
 ## O projektu
 Digitalizacija Digitalnega Potrdila je inovativna mobilna aplikacija, ki omogoča slovenskim državljanom hitro in varno pridobitev kvalificiranega digitalnega potrdila SIGEN-CA neposredno preko mobilne naprave.
 
+## Vplivi rešitve na uporabnike
+
+- **Preprostejši in hitrejši dostop** – pridobitev digitalnega potrdila v manj kot 30 minutah
+- **24/7 razpoložljivost** – storitev je dostopna kadarkoli in ni več omejena na posamezne upravne enote
+- **Nižji stroški** – odprava potnih stroškov, nepotrebnega tiskanja papirja in izgube časa
+- **Mobilna podpora** – uporaba neposredno na mobilnih napravah
+- **Boljša uporabniška izkušnja** – intuitiven uporabniški vmesnik za vse fizične osebe in državljane v tujini
+
+## Vplivi rešitve na ponudnika storitve
+
+- **Hitrejši čas opravljanja** – izdaja digitalnega potrdila v manj kot 30 minutah
+- **Znižani stroški in obseg dela** – zmanjšanje fizičnega dela na lokacijah, kar pomeni manjšo potrebo po zaposlenih in nižje stroške plač
+- **Znižanje obremenjenosti zaposlenih** – manjša delovna obremenitev zaradi popolne digitalizacije postopkov
+- **Zmanjšanje čakalnih vrst na upravnih enotah** – manj ljudi na fizičnih lokacijah
+
 ## Aplikacija digitalizira celoten proces:
 
 1. Registracija uporabnika z vgrajenim GDPR consent managementom
