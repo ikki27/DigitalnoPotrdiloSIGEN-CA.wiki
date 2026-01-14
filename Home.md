@@ -1,7 +1,16 @@
 # Welcome to the DigitalnoPotrdiloSIGEN-CA wiki!
 
 ## O projektu
-Digitalizacija Digitalnega Potrdila je inovativna mobilna aplikacija, ki omogoča slovenskim državljanom hitro in varno pridobitev kvalificiranega digitalnega potrdila SIGEN-CA neposredno preko mobilne naprave.
+Projekt predstavlja celostno digitalno platformo za pridobitev kvalificiranih
+digitalnih potrdil, ki temelji na zanesljivi identifikaciji na daljavo, naprednem biometričnem
+preverjanju obraza, za povečanje varnosti in preprečevanje goljufij, saj sistem potrjuje
+prisotnost dejanske osebe. Postopek je optimiziran za mobilne naprave, kar omogoča
+izdajo potrdila neposredno v mobilni napravi. Sistem zagotavlja popolnoma avtomatiziran
+in varen postopek, skladen z evropsko Uredbo eIDAS, ki omogoča izdajo potrdil 24 ur na
+dan, 7 dni v tednu, brez potrebe po fizičnem obisku prijavne službe na upravni enoti. To
+zagotavlja izjemno dostopnost in bistveno skrajša čas od vložitve zahteve do uporabe
+potrdila. Sistem je zasnova tudi za minimalno število korakov in je prilagodljiv tudi
+uporabnikom z manj digitalnimi znanji.
 
 ## Vplivi rešitve na uporabnike
 
