@@ -1,12 +1,11 @@
- O projektu:
-Digitalizacija Digitalnega Potrdila je inovativna mobilna aplikacija, ki omogoča slovenskim državljanom hitro in varno pridobitev kvalificiranega digitalnega potrdila SIGEN-CA neposredno preko mobilne naprave.
-Aplikacija digitalizira celoten proces:
+Kontakt & Podpora
 
-✅ Registracija uporabnika z vgrajenim GDPR consent managementom
-📸 Fotografiranje osebne izkaznice z OCR ekstrakcijo podatkov
-🤳 Biometrična verifikacija (selfie matching)
-💳 Plačilo preko varnih plačilnih kanalov
-📜 Izdaja certifikata skladno z eIDAS standardi
-🔐 Varno shranjevanje privatnega ključa na napravi
+Email: [info@sigen-ca.si](mailto:info@sigen-ca.si)
+Telefon: +386 1 234 5678
+Support chat: 24/7 v aplikaciji
+Website: https://www.sigen-ca.si/
 
-
+Licenca
+Proprietary License - © 2026 SIGEN-CA d.o.o.
+Ta projekt je lastniška programska oprema. Vsa pravica pridržana. Kopiranje, distribucija ali uporaba brez pisnega dovoljenja SIGEN-CA d.o.o. je prepovedana.
+Za licenčne poizvedbe kontaktirajte: [legal@sigen-ca.si](mailto:legal@sigen-ca.si)
